@@ -57,5 +57,141 @@ For the data files, the naming will be as follows: *date_SRRxxxx_datatype_seqtyp
 ```
 
 ### Time Frame
-![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/e3fefd1d-824e-4558-b7ee-2c30a4352316)
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/b/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/b/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{background:red;
+	mso-pattern:black none;}
+.xl66
+	{color:white;
+	font-weight:700;
+	border:.5pt solid windowtext;
+	background:#404040;
+	mso-pattern:black none;}
+.xl67
+	{color:white;
+	mso-number-format:"dd\/mmm";
+	border:.5pt solid windowtext;
+	background:#404040;
+	mso-pattern:black none;}
+.xl68
+	{color:white;
+	border:.5pt solid windowtext;
+	background:#404040;
+	mso-pattern:black none;}
+.xl69
+	{background:#404040;
+	mso-pattern:black none;}
+.xl70
+	{background:yellow;
+	mso-pattern:black none;}
+.xl71
+	{color:windowtext;
+	mso-number-format:"dd\/mmm";
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl72
+	{color:windowtext;
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl73
+	{color:windowtext;
+	mso-number-format:"dd\/mmm";
+	border:.5pt solid windowtext;
+	background:red;
+	mso-pattern:black none;}
+.xl74
+	{color:windowtext;
+	border:.5pt solid windowtext;
+	background:red;
+	mso-pattern:black none;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Day | Hours | Process | Status | Data Type | Software | Estimated   Run-time |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | --
+22-mar | 2 | Seminar | Completed |   |   | 2h |   | Hard Deadline
+26-mar |   | Project plan Deadline |   |   |   |   |   |  
+27-mar | 4 | Seminar |   |   |   | 4h |   | Personal Deadline
+28-mar |   | Project Plan Deadline |   |   | Github |   |   |  
+29-mar | 3 | Setting up directory |   |   | Uppmax | 3h |   |  
+04-apr | 5 | Illumina WGS QC |   | Illumina/Fastq | FastQC | 20 min |   |  
+04-apr | 3 | Illumina WGS   preprocessing |   | Illumina/Fastq | Trimmomatic | 20 min |   |  
+05-apr | 12 | PacBio Assembly |   | PacBio | Flye | 8h (4 cores) |   |  
+08-apr | 6 | Assembly Polishing |   | Illumina + PacBio   assembly | Pilon | 3h (2 cores) |   |  
+08-apr | 3 | Assembly Evaluation |   | Polished Genome | Quast | 1h (1 core) |   |  
+08-mar |   | Genome Assembly   Deadline |   |   |   |   |   |  
+09-apr | 3 | Illumina RNA seq QC |   | Illumina RNA seq | FastQC | 2h |   |  
+09-apr | 5 | Illumina RNA seq   Preprocessing |   | Illumina RNA seq | Trimmomatic | 3h |   |  
+11-apr | 8 | RNA Mapping |   | Cleaned RNA seq | STAR | 4h (8 cores) |   |  
+12-apr |   | Genome Assembly   Deadline |   |   |   |   |   |  
+16-apr | 16 | Annotation |   | Assembled Genome +   Mapped RNA seq | BRAKER | 12h |   |  
+18-apr |   | Annotation Deadline |   |   |   |   |   |  
+23-apr | 12 | Transcriptome   Assembly |   | Cleaned RNA seq | Trinity | 10h (4 cores) |   |  
+25-apr |   | Annotation Deadline |   |   |   |   |   |  
+02-maj | 14 | Differential   Expression |   | Annotated Genome | Htseq/Deseq2 | 12h |   |  
+06-maj | 8 | Analyzing Results |   | Diff. Expression,   Transcriptome |   | 8h |   |  
+08-maj | 8 | Finalizing Wiki |   |   | Github | 8h |   |  
+13-maj |   | Deadline Wiki |   |   |   |   |   |  
+15-maj |   | Deadline Wiki |   |   |   |   |   |  
+
+
+
+</body>
+
+</html>
+
 
