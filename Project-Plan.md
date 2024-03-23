@@ -40,8 +40,8 @@ For the data files, the naming will be as follows: *date_SRRxxxx_datatype_seqtyp
 │ │ ├── /PacBio
 │ │ │ └── /WGS
 │ │ └── /Illumina
-│ │ ├── /WGS
-│ │ └── /RNASeq
+│ │   ├── /WGS
+│ │   └── /RNASeq
 │ ├── /PreprocessedData
 │ │ ├── /TrimmedReads
 │ │ └── /QualityChecked
