@@ -57,3 +57,5 @@ For the data files, the naming will be as follows: *date_SRRxxxx_datatype_seqtyp
 ```
 
 ### Time Frame
+![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/e3fefd1d-824e-4558-b7ee-2c30a4352316)
+
