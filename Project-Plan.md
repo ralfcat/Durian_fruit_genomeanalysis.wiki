@@ -20,7 +20,8 @@ Approximately, all of the raw-files amount to 178.75 Gb. The amount of data will
 
 
 ### Analyses Workflow
-![draft_flowchart_genomeanalysis](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/9c555b24-ce7e-44d7-9dd5-a541bd5f1724)
+![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/42eadaa4-7ce0-4164-b9a2-011d0cec0b24)
+
 
 ### Data Management
 This will be the general outline for how the data is stored. The code and data is stored seperately, with the code also being linked to this Github-repository for version control. The naming of the code-files should be as follows: *order_operation_description.sh*. For example, a preprocessing script could look like this *01_preprocessing_trimming.sh*, where order = 01 (the first of its kind) , operation = preprocessing, description = trimming.
