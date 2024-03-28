@@ -25,7 +25,7 @@ Approximately, all of the raw-files amount to 178.75 Gb. The amount of data will
 
 
 ### Analyses Workflow
-![genome_correct drawio](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/d6d0b552-121b-4976-b63f-09d6b62664aa)
+![flowchart_genomw drawio](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/1f191522-7bf1-4c15-afa1-f892998c49ff)
 
 
 ### Data Management
