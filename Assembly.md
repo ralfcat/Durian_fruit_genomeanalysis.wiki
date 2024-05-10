@@ -61,9 +61,19 @@ Here, "$POLISHED_ASSEMBLY_PATH " is the path to the Pilon assembly and "-o" is t
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/7ca6b086-81d0-4153-93dd-79011a5c4a0d)
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/6f17eb40-e43e-4769-88c6-c2f2b1d8ee9d)
 
+The main takeaway from the table is the total number of contigs, longest contig, N50 and L50. Generally, a low number of contigs is prefered since its desirable to have the genome as "complete" as possible. The reads provided were from a single chromosome, thus making it possible, though implausible, to have a single contig. However, 488 contigs does not equal a bad assembly. It could be that some contigs just contains very little information. Therefore, looking at the N50 and L50 values is more suitable. The N50 statistic is defined as the length of the shortest contig which 50% of the entire assembly is contained in contigs of that length or longer. Put in simpler terms: Arrange the contigs in descending order of length. Calculate the cumulative sum of the lengths. The last contig that adds up to 50% of the total genome size is the N50 value. As can be seen in the table, the N50 value amounted to 525172, which shows that even though the number of contigs was high, the N50 value is still relativly large, which is an indicator of a good assembly
+
+The L50 value is the smallest number of contigs that make up 50% of the total genome size. Coincidentally, the size of the smallest contig in the L50 is the N50 value.The L50 value was 14, meaning that at least 14 contigs out of the 488 was needed to make up 50% of the genome. This is also a relativly small number, further proving that the high number of contigs do not neccesairly indicate a poor assembly. A small L50 value points towards a good assembly.
 
 ## Remove repeats Repeatmasker
+To remove repeat sequences in the assembly, Repeatmasker was used. 
 
+### Command
+RepeatMasker -pa 4 -dir $out_path $assembly_path
+
+Here, "-pa 4" specifies the number of threads/cores, "assembly_path" is the path to the assembly obtained from Pilon and "out_path" specifies the output directory.
+
+Repeatmasker identifies the repeat sequences and "masks" them by substituing them with 'N'. This is important later in the annotation state since only the CDS are desirable. 
 
 
 
