@@ -39,12 +39,27 @@ samtools index $BAM_FILE*
 BWA creates a SAM file as its output which can be very large. To adress this, samtools was used to first compress the SAM file into a BAM file. In further downstream analysis, the BAM file needs to be sorted and indexed which was also handled with samtools as can be seen in the command. This produces an indexed BAM, i.e. a BAI file.
 
 ## Assembly polishing Pilon
-The BAI file from the short reads mapping with BWA was then put into Pilon for further polishing. 
+After mapping the Illumina WGS reads to the PacBio Flye assembly, the resulting BAI file was put into *Pilon*. Pilon improves the genome assembly by correcting bases, misassemblies and filling gaps using the mapped reads.
+
+## Command
+java -Xmx14G -jar $PILON_HOME/pilon.jar \
+    --genome $ASSEMBLY_PATH \
+    --frags $BAM_DIR \
+    --output $OUT_DIR/pilon_polished \
+    --threads 2 \
+    --changes
+This command was used with Pilon/1.24. The flag "-XmX14G" specifies the memory allocated for Java being 14 G, "-jar" is used for specifying in which directory Pilon is contained, "-genome" specifies the path to the PacBio assembly obtained from Flye, "-frags" specifies the directory of the sorted BAM files obtained after the BWA alignment, "-output" is the output directory, "-threads" is how many threads/cores is being used and finaly "-changes" creates an additional output file that states all the changes Pilon made to the assembly. The command could be run without the "-changes" flag, but the additional output could potentially be of use for logging purposes if something goes wrong further down the line.
 
 ## Assembly evaluation Quast
+Checking the quality of the assembly is a crucial step to ensure that the denovo assembly of the genome has been done correctly. Quast evaluates the quality of the genome by calculating metrics such as the number of contigs, the total length of all contigs, the largest contig size, N50 (a statistical measure of average contig size), and L50 (the smallest number of contigs that make up half of the genome size).
 
+### Command
+quast.py $POLISHED_ASSEMBLY_PATH  -o $OUT_DIR
+
+Here, "$POLISHED_ASSEMBLY_PATH " is the path to the Pilon assembly and "-o" is the specified output directory. Quast can take reference genomes as well for better evaluation, however, since this project involves denovo assembly of the Durian fruit genome, no reference genome was 
 
 ## Remove repeats Repeatmasker
+
 
 
 
