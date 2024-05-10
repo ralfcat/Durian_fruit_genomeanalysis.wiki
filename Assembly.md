@@ -2,6 +2,7 @@
 FastQC was used to determine the quality and viability of the Illumina WGS reads. The reads provided were already trimmed and the adapters had been removed, however, it is still appropriate and important to check the quality of the reads. 
 This is the command used for running FastQC:
 
+### Command
 *fastqc $input_file -o $output_directory -t 2*
 
 The input file was a fastq file containing the reads, the flag "-o" specifies the output directory and "-t 2" specifcies that its using 2 threads/cores.
@@ -13,7 +14,7 @@ Looking at the image, it can be seen that the sequence quality per base is very 
 ## Pacbio assembly Flye
 To get a good genome assembly, both long reads from PacBio and short reads with Illumina will be used. For assembly of the long reads, *Flye* is used. Flye works by first filtering out contaminants and bad reads. Then it creates a very rough initial assembly using a de Brujin graph approach. de Brujin graphs breaks the reads down to a fixed k-mer size and portrays each k-mer as a node in a graph. If a k-mer is followed by a different k-mer in a read, than a line is drawn between those two nodes (directed edge). Visiting every node exactly once creates the de Bruijn graph. Flye uses a relative long k-mer size since it works with assembly of long reads. The next step for Flye is to map the repeats and use this to connect the disjoint contigs created in the first rough assembly with the de Brujin graph.
 
-The command for running Flye was:
+### Command
 
 flye --pacbio-raw /home/victoe/Genome_analysis/Data/RawData/PacBio/SRR6037732_scaffold_10.fq.gz \
      --out-dir /home/victoe/Genome_analysis/Data/Assembly/PacBioAssembly \
@@ -24,8 +25,9 @@ By looking at the length of the contigs in the output file, it could be determin
 
 
 ## Short reads mapping BWA
-To get a more complete genome assembly, the short reads from Illumina were mapped to the PacBio assembly created by Flye. This was done using BWA with this command:
+To get a more complete genome assembly, the short reads from Illumina were mapped to the PacBio assembly created by Flye.
 
+### Command
 *bwa mem -t 2 $ASSEMBLY_PATH $READ1 $READ2 | \
 samtools view -@ 2 -bu - | \
 samtools sort -@ 2 -o $BAM_FILE
