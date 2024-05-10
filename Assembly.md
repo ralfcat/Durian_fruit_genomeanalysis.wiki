@@ -56,7 +56,11 @@ Checking the quality of the assembly is a crucial step to ensure that the denovo
 ### Command
 quast.py $POLISHED_ASSEMBLY_PATH  -o $OUT_DIR
 
-Here, "$POLISHED_ASSEMBLY_PATH " is the path to the Pilon assembly and "-o" is the specified output directory. Quast can take reference genomes as well for better evaluation, however, since this project involves denovo assembly of the Durian fruit genome, no reference genome was 
+Here, "$POLISHED_ASSEMBLY_PATH " is the path to the Pilon assembly and "-o" is the specified output directory. Quast can take reference genomes as well for better evaluation, however, since this project involves denovo assembly of the Durian fruit genome, no reference genome was used.
+
+![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/7ca6b086-81d0-4153-93dd-79011a5c4a0d)
+![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/6f17eb40-e43e-4769-88c6-c2f2b1d8ee9d)
+
 
 ## Remove repeats Repeatmasker
 
