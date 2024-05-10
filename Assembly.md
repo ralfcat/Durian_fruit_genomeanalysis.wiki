@@ -1,17 +1,17 @@
-#Illumina FastQC Quality Control
+# Illumina FastQC Quality Control
 
-#Pacbio assembly Flye
+# Pacbio assembly Flye
 
-#Short reads mapping BWA
-
-
-#Assembly polishing Pilon
+# Short reads mapping BWA
 
 
-#Assembly evaluation Quast
+# Assembly polishing Pilon
 
 
-#Remove repeats Repeatmasker
+# Assembly evaluation Quast
+
+
+# Remove repeats Repeatmasker
 
 
 
