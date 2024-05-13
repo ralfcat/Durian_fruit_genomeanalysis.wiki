@@ -16,6 +16,7 @@ cultivar.
 
 ### Command
 The "command" for the Tissue comparison:
+
 dds <- DESeqDataSetFromMatrix(countData = count_matrix,
                               colData = metadata,
                               design = ~ tissue)
@@ -25,6 +26,7 @@ dds <- dds[keep,]
 dds <- DESeq(dds)
 
 The command for aril comparison:
+
 dds <- DESeqDataSetFromMatrix(countData = count_matrix,
                               colData = metadata,
                               design = ~ Cultivar)
