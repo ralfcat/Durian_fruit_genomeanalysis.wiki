@@ -9,12 +9,15 @@ $BAM /home/victoe/Genome_analysis/Data/Annotation/braker_output2/GeneMark-ET/gen
 
 The flag "f bam" specifies that the format of the input file is BAM and "s no" tells HTSeq that the reads are not strand specific, which is the case for this project. This needs to be specified due to the default being "s yes". The command then takes the GTF file obtained from Braker and also specifies the output name.
 ## Differential Expression DESeq2
-When the count files from HTSeq has been obtained, DESeq2 can be run. DESeq2 is a package for R made specifically for differential expression analysis. DESeq2 utilizes the metadata containing the information about the samples for its analysis. 
+DESeq2 is a package for R specifically intended for differential expression analysis. DESeq2 utilizes the metadata containing the information about the samples for its analysis, as well as the counts file obtained from HTSeq.
 
-Two different differential expression analysis was performed
+Two different differential expression analysis was performed; Aril comparison between cultivars and tissue comparison within the Musang King cultivar.
 ### Tissue Comparison in Musang King
+From the samples provided, five of them were from the Musang King cultivar. Two of these samples were from the aril and the remaining three were from the leaf, root and stem. The aril of the fruit is of special interest due to the odor of the fruit coming from the aril and not the leaf, root or stem. Doing a differential expression analysis across these tissues will show which genes are under- respectively overexpressed. 
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/ed19d0b9-b9ae-46ad-aa84-4059680c422d)
+
+
 
 #### Heatmap of 10 Most Significant Genes
 
