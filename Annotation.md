@@ -42,21 +42,21 @@ Eggnogmapper is a tool for functional annotation of a genome. It utilizes the eg
 
 ### Output Descriptors
 - **query**: Identifier of the query sequence used for annotation.
-- **seed_ortholog**: Best ortholog for the query sequence from the eggNOG database, used to transfer annotations.
-- **evalue**: Expectation value for the alignment, indicating the significance of the match.
+- **seed_ortholog**: Best ortholog for the query sequence from the eggNOG database.
+- **evalue**: Expectation value for the alignment, significance of the match.
 - **score**: Alignment score between the query and the seed ortholog.
-- **eggNOG_OGs**: EggNOG Orthologous Groups to which the query is assigned.
-- **max_annot_lvl**: Highest taxonomic level at which annotations are consistent or available.
-- **COG_category**: Cluster of Orthologous Groups category assigned to the query.
-- **Description**: General description of the protein function based on database evidence.
-- **Preferred_name**: Commonly used or accepted name for the protein.
-- **GOs**: Gene Ontology terms describing biological processes, cellular components, and molecular functions.
-- **EC**: Enzyme Commission number, categorizing the enzyme based on the chemical reactions they catalyze.
-- **KEGG_ko**: KEGG Orthology numbers linking the query to specific ortholog groups in the KEGG database.
-- **KEGG_Pathway**: Biochemical pathways from the KEGG database involving the query protein.
-- **KEGG_Module**: KEGG modules that the protein is part of, representing groups of genes working together in specific functions.
-- **KEGG_Reaction**: Specific chemical reactions catalyzed or participated in by the protein, according to KEGG.
-- **KEGG_rclass**: Reaction class in KEGG, categorizing the type of reaction based on chemical transformations.
+- **eggNOG_OGs**: EggNOG Orthologous Groups.
+- **max_annot_lvl**: Highest taxonomic level that the annotations are available at.
+- **COG_category**: Cluster of Orthologous Groups.
+- **Description**: General description of the protein function.
+- **Preferred_name**: Commonly used names of the protein.
+- **GOs**: Gene Ontology terms.
+- **EC**: Enzyme Commission number.
+- **KEGG_ko**: KEGG Orthology numbers.
+- **KEGG_Pathway**: KEGG pathway.
+- **KEGG_Module**: KEGG modules that the protein is part of.
+- **KEGG_Reaction**: KEGG reactions.
+- **KEGG_rclass**: Reaction class in KEGG.
 
 
 
