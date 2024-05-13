@@ -19,4 +19,7 @@
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/38251b99-fb7b-4784-abde-f18f9ad90b0e)
 
+### PCA
+
+![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dc30a04d-c024-4062-a4ef-a731c8dd7ca3)
 
