@@ -37,8 +37,8 @@ Here, only four genes were upregulated and five downregulated with the rest bein
 #### Heatmap of 10 Most Significant Genes
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/38251b99-fb7b-4784-abde-f18f9ad90b0e)
-The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples).
+The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples). See Biological Interpretation for further analysis of the significant genes.
 ### PCA
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dc30a04d-c024-4062-a4ef-a731c8dd7ca3)
-
+The PCA plot visualizes the patterns in the gene expression data. It does this by reducing it to the two most informative components (PC1 and PC2). These components captures the greatest variance in the dataset with PC1 capturing 57% of the variability and PC2 capturing 31% of the variability among the samples. PC1 is thus the most significant source of variation among the samples, followed by PC2.
