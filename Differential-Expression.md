@@ -26,6 +26,7 @@ More specifically, the plot shows 1306 genes with 81 of them being upregulated, 
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/a4ecc142-ae1f-4e6a-ad22-24ea516df5ac)
 
+By extracting the ten most significant genes, i.e. the genes with the smallest p-values and significant fold changes, a heatmap was constructed. 
 
 ### Aril Comparison Between Different Cultivars
 
