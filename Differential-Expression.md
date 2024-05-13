@@ -1,10 +1,17 @@
-To analyze why the Durian fruit has its certain characteristics, differential expression is highly suitable. Since the data comes from different tissues as well as different cultivars of the Durian fruit (see *Metadata.csv*), comparing the expression levels across these could result in findings of genes that are specifically responsible of the fruits characteristics.
+To analyze why the Durian fruit has its certain characteristics, differential expression is highly suitable. Since the data comes from different tissues as well as different cultivars of the Durian fruit (see *Metadata.csv*), comparing the expression levels across these could result in findings of genes that are specifically responsible of the fruits characteristics. DESeq2 was used for the differential expression analysis and HTSeq for generating the count files used in DESeq2.
 ## Gene count HTSeq
-HTSeq is a Python library used to count the number of RNA-Seq reads aligning to each gene in a genome and it uses the structural annotation obtained from Braker to do this.
+HTSeq is a Python library used to count the number of RNA-Seq reads aligning to each gene in a genome and it uses the structural annotation obtained from Braker to do this. It takes the GTF file obtained from Braker, as well as the BAM files from the Star mapping as its input. The  output of the script is a count file for each BAM file provided. HTSeq needs to be run before the actual differential expression analysis, since the count files are a required input for DESeq2. 
 ### Command
+The command was executed with version htseq/2.0.2.
 
+htseq-count -f bam -s no \
+$BAM /home/victoe/Genome_analysis/Data/Annotation/braker_output2/GeneMark-ET/genemark.gtf > $(basename $BAM .bam).counts2.txt
+
+The flag "f bam" specifies that the format of the input file is BAM and "s no" tells HTSeq that the reads are not strand specific, which is the case for this project. This needs to be specified due to the default being "s yes". The command then takes the GTF file obtained from Braker and also specifies the output name.
 ## Differential Expression DESeq2
+When the count files from HTSeq has been obtained, DESeq2 can be run. DESeq2 is a package for R made specifically for differential expression analysis. DESeq2 utilizes the metadata containing the information about the samples for its analysis. 
 
+Two different differential expression analysis was performed
 ### Tissue Comparison in Musang King
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/ed19d0b9-b9ae-46ad-aa84-4059680c422d)
