@@ -1,4 +1,4 @@
-To analyze why the Durian fruit has its certain characteristics, differential expression is highly suitable. Since the data comes from different tissues as well as different cultivars of the Durian fruit, comparing the expression levels across these could result in
+To analyze why the Durian fruit has its certain characteristics, differential expression is highly suitable. Since the data comes from different tissues as well as different cultivars of the Durian fruit, comparing the expression levels across these could result in findings of genes that are specifically responsible of the fruits characteristics.  
 ## Gene count HTSeq
 HTSeq is a Python library used to count the number of RNA-Seq reads aligning to each gene in a genome and it uses the structural annotation obtained from Braker to do this.
 ### Command
