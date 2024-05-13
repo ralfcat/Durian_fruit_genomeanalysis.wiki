@@ -17,9 +17,9 @@ From the samples provided, five of them were from the Musang King cultivar. Two 
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/ed19d0b9-b9ae-46ad-aa84-4059680c422d)
 
-This volcano plot shows the log2 fold change (log2FC) plotted against the log10 adjusted p-value. A gene is classified as upregulated if the log2FC is greater 1 and the adjusted p-value is significant, i.e. <0.05. In contrast, a gene is classified as downregulated if the log2FC is lower than -1 and has a significant p-value (<0.05). 
+This volcano plot shows the log2 fold change (log2FC) plotted against the log10 adjusted p-value. A gene is classified as upregulated if the log2FC is greater 1 and the adjusted p-value is significant, i.e. <0.05. In contrast, a gene is classified as downregulated if the log2FC is lower than -1 and has a significant p-value (<0.05). Aril was used as the reference for this volcano plot.
 
-More specifically, the plot shows 1306 genes with 81 of them being upregulated, 49 downregulated and the rest being not significant (p-value greater than 0.05).
+More specifically, the plot shows 1306 genes with 81 of them being upregulated, 49 downregulated and the rest being not significant (p-value greater than 0.05). Meaning that 81 genes were upregulated in reference to the aril, while 49 were downregulated in reference to the aril. The biological purpose of a leaf, stem, root and aril varies alot. Therefore, it is highly likely that gene expression levels in these tissues will differ, which is what can be seen in the volcano plot above.
 
 
 #### Heatmap of 10 Most Significant Genes
@@ -29,13 +29,15 @@ More specifically, the plot shows 1306 genes with 81 of them being upregulated, 
 By extracting the ten most significant genes, i.e. the genes with the smallest p-values and significant fold changes, a heatmap was constructed. Every row in the heatmap represents a given name and the columns represent each sample. See *Biological Interpretation* for further analysis of the significant genes. 
 
 ### Aril Comparison Between Different Cultivars
-
+The second differential expression analysis compared aril samples between the Musang King and Monthong cultivar. Comparing between two cultivars, where one of them has more odor than the other, can also result in findings of genes reponsible for the characteristics of the Durian fruit.
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/ef7d920e-e0a6-40cf-a0c9-49892895bf24)
+
+Here, only four genes were upregulated and five downregulated with the rest being not significant. The reason that such few genes are up/downregulated is that its the same tissue being compared. It is not likely that the genes expressed in the arils between the cultivars differs at a great level, in contrast to the previous analysis where the gene expression levels in the leaf and aril can differ a great deal.   
 
 #### Heatmap of 10 Most Significant Genes
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/38251b99-fb7b-4784-abde-f18f9ad90b0e)
-
+The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples).
 ### PCA
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dc30a04d-c024-4062-a4ef-a731c8dd7ca3)
