@@ -17,6 +17,9 @@ From the samples provided, five of them were from the Musang King cultivar. Two 
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/ed19d0b9-b9ae-46ad-aa84-4059680c422d)
 
+This volcano plot shows the log2 fold change (log2FC) plotted against the log10 adjusted p-value. A gene is classified as upregulated if the log2FC is greater 1 and the adjusted p-value is significant, i.e. <0.05. In contrast, a gene is classified as downregulated if the log2FC is lower than -1 and has a significant p-value (<0.05). 
+
+More specifically, the plot shows 1306 genes with 81 of them being upregulated, 49 downregulated and the rest being not significant (p-value greater than 0.05).
 
 
 #### Heatmap of 10 Most Significant Genes
