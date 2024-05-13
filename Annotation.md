@@ -13,7 +13,7 @@ STAR --runThreadN 8 \
      --readFilesIn $read1 $read2 \
      --readFilesCommand zcat \
      --outFileNamePrefix $OUTPUT_DIR/${sample_name}_ \
-     --outSAMtype BAM SortedByCoordinate
+     --outSAMtype BAM SortedByCoordinate \
 This command performs the actual mapping of the RNA seq data to the masked genome. "--readFilesIn $read1 $read2" specifies the input files containing the RNA seq reads, where read1 and read2 are placeholders for the forward and reverse reads respectively. "readFileCommand zcat" specifies that the input files are compressed and needs to be decompressed using zcat. "outFileNamePrefix" sets the specific outfile name. Finally, "outSAMtype BAM SortedByCoordinate" specifies the format of the output file to be in BAM format, aswell as it should be sorted by genomic coordinates. Having the output file in BAM format instead of SAM is highly appropriate when dealing with large genomic files, since BAM files are more compressed than SAM files.
 
 ## Annotation using Braker
