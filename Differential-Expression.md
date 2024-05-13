@@ -9,9 +9,34 @@ $BAM /home/victoe/Genome_analysis/Data/Annotation/braker_output2/GeneMark-ET/gen
 
 The flag "f bam" specifies that the format of the input file is BAM and "s no" tells HTSeq that the reads are not strand specific, which is the case for this project. This needs to be specified due to the default being "s yes". The command then takes the GTF file obtained from Braker and also specifies the output name.
 ## Differential Expression DESeq2
-DESeq2 is a package for R specifically intended for differential expression analysis. DESeq2 utilizes the metadata containing the information about the samples for its analysis, as well as the counts file obtained from HTSeq.
+DESeq2 is a package for R specifically intended for differential expression analysis. DESeq2 utilizes the metadata containing the information about the samples for its analysis, as well as the counts file obtained from HTSeq. 
 
-Two different differential expression analysis was performed; Aril comparison between cultivars and tissue comparison within the Musang King cultivar.
+Two different differential expression analysis was performed; Aril comparison between cultivars and tissue comparison within the Musang King 
+cultivar.
+
+### Command
+The "command" for the Tissue comparison:
+dds <- DESeqDataSetFromMatrix(countData = count_matrix,
+                              colData = metadata,
+                              design = ~ tissue)
+
+keep <- rowSums(counts(dds) >= 10) >= 2 
+dds <- dds[keep,]
+# Run DESeq analysis
+dds <- DESeq(dds)
+
+The command for aril comparison:
+dds <- DESeqDataSetFromMatrix(countData = count_matrix,
+                              colData = metadata,
+                              design = ~ Cultivar)
+
+keep <- rowSums(counts(dds) >= 10) >= 2 
+dds <- dds[keep,]
+# Run DESeq analysis
+dds <- DESeq(dds)
+
+The "design" variable instructs DESeq2 to filter samples on a certain column in the metadata, in this case tissue or cultivar. "Keep" and the first "dds" removes genes that has low counts in two samples or more. By doing this, the data becomes less noisy and easier to analyze. Genes with low counts also can not be statistically analyzed as much as other genes can, thus giving risk of false results.
+
 ### Tissue Comparison in Musang King
 From the samples provided, five of them were from the Musang King cultivar. Two of these samples were from the aril and the remaining three were from the leaf, root and stem. The aril of the fruit is of special interest due to the odor of the fruit coming from the aril and not the leaf, root or stem. Doing a differential expression analysis across these tissues will show which genes are under- respectively overexpressed. 
 
@@ -39,6 +64,11 @@ Here, only four genes were upregulated and five downregulated with the rest bein
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/38251b99-fb7b-4784-abde-f18f9ad90b0e)
 The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples). See Biological Interpretation for further analysis of the significant genes.
 ### PCA
+There were eight samples in total, each of them containing around 1300 genes with a significant gene count. This is a large dataset, which can be incrediby difficult to work with. By using PCA as dimensionality reduction, the samples can be compared to each other in gene expression levels. 
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dc30a04d-c024-4062-a4ef-a731c8dd7ca3)
-The PCA plot visualizes the patterns in the gene expression data. It does this by reducing it to the two most informative components (PC1 and PC2). These components captures the greatest variance in the dataset with PC1 capturing 57% of the variability and PC2 capturing 31% of the variability among the samples. PC1 is thus the most significant source of variation among the samples, followed by PC2.
+The PCA plot visualizes the patterns in the gene expression data. It does this by reducing it to the two most informative components (PC1 and PC2). These components captures the greatest variance in the dataset with PC1 capturing 57% of the variability and PC2 capturing 31% of the variability among the samples. PC1 is thus the most significant source of variation among the samples, followed by PC2. 
+
+There are some clear clusters of samples, indicating similarity in gene expression levels. Most of the aril samples tend to cluster to lower right of the PCA plot, with the exception of one of the aril samples from the Monthong cultivar. The reason behind this could be because of the way the samples were harvested. The outlier could have been potentially harvested while not ripe/over-ripe, which could explain the significant difference in the PCA plot. RNA-seq data in general is difficult to analyze, especially several samples of the same thing, since it requires the samples to have been gathered under the same conditions.
+
+There is also a clear difference between arils and the other tissues. The other tissues are clustered in the top right, while all aril samples are on the lower end of the PC2 axis (y-axis). This can be attributed to the different functions of the tissues, which also affects gene expression levels.
