@@ -22,7 +22,6 @@ dds <- DESeqDataSetFromMatrix(countData = count_matrix,
 
 keep <- rowSums(counts(dds) >= 10) >= 2 
 dds <- dds[keep,]
-# Run DESeq analysis
 dds <- DESeq(dds)
 
 The command for aril comparison:
@@ -32,7 +31,6 @@ dds <- DESeqDataSetFromMatrix(countData = count_matrix,
 
 keep <- rowSums(counts(dds) >= 10) >= 2 
 dds <- dds[keep,]
-# Run DESeq analysis
 dds <- DESeq(dds)
 
 The "design" variable instructs DESeq2 to filter samples on a certain column in the metadata, in this case tissue or cultivar. "Keep" and the first "dds" removes genes that has low counts in two samples or more. By doing this, the data becomes less noisy and easier to analyze. Genes with low counts also can not be statistically analyzed as much as other genes can, thus giving risk of false results.
