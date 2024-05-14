@@ -1,3 +1,5 @@
+This genome assembly follows a denovo approach with long PacBio WGS reads complemented with short Illumina WGS reads. The entire genome was not assembled, only scaffold 10 of the durian genome. The PacBio reads were assembled using Flye, with the Illumina short reads later being mapped to the PacBio assembly. Furthermore, Pilon and repeatmasker was used to finalize the assembly and to create a masked genome.
+
 ## Illumina FastQC Quality Control
 FastQC was used to determine the quality and viability of the Illumina WGS reads. The reads provided were already trimmed and the adapters had been removed, however, it is still appropriate and important to check the quality of the reads. 
 This is the command used for running FastQC:
