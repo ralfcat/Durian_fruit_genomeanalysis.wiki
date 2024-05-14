@@ -2,11 +2,11 @@
 Two differential analysis were run, each identifying the ten most significant genes. By cross-matching these genes with the functional annotations from eggnogmapper, the function and role of the genes can be infered.
 
 
-![Skärmavbild 2024-05-14 kl  17 29 29](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/87554569-78b8-49c8-acde-824be5c2fc86)
+![Skärmavbild 2024-05-14 kl  18 23 42](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/3c1aa6a3-cc89-4705-b319-f00f63d7cd02)
 
 The table above shows the ten most significant genes in the tissue comparison in the Musang King cultivar.
 
-![Skärmavbild 2024-05-14 kl  17 30 06](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/a2e9a263-2ef5-446f-aadc-eacdb0c53eb4)
+![Skärmavbild 2024-05-14 kl  18 24 57](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dfb460b7-edeb-4757-8a75-99e814a6d6b7)
 
 This table shows the ten most significant genes in the aril comparison between the Musang King and Monthong cultivar.
 
