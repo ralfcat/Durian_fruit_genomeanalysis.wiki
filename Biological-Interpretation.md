@@ -2,12 +2,11 @@
 Two differential analysis were run, each identifying the ten most significant genes. By cross-matching these genes with the functional annotations from eggnogmapper, the function and role of the genes can be infered.
 
 
-![Skärmavbild 2024-05-14 kl  16 57 19](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/84ae2565-8506-42af-9565-c51e76178b00)
-
+![Skärmavbild 2024-05-14 kl  17 29 29](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/87554569-78b8-49c8-acde-824be5c2fc86)
 
 The table above shows the ten most significant genes in the tissue comparison in the Musang King cultivar.
 
-![Skärmavbild 2024-05-14 kl  17 04 00](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/5da833f3-fd2d-4087-9eea-9b10d6a6e580)
+![Skärmavbild 2024-05-14 kl  17 30 06](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/a2e9a263-2ef5-446f-aadc-eacdb0c53eb4)
 
 This table shows the ten most significant genes in the aril comparison between the Musang King and Monthong cultivar.
 
@@ -15,7 +14,7 @@ The "Genes" column is the unique names given by Braker and eggnogmapper to the g
 
 According to the reference paper, sulfur related processes is what gives rise to the specific odor of the Durian fruit. The eggNOG database provides a lot of collected information gathered from several databases, making it a good place to start looking for the function of the genes found. Each OG number for the significant genes were searched in the eggNOG database to find the function. Several genes, as can be seen in the table, did not have a known function assigned.
 
-By checking the "functional profile" in the eggNOG database, more information regarding the function of the gene could be infered. This list all the GO terms the gene is involved in and also the frequency which they are involved. If a gene had the GO term "Sulfur compound metabolism" and the frequency was above one percent, it got marked as "yes" in that specific column in the tables above.
+By checking the "functional profile" in the eggNOG database, more information regarding the function of the gene could be infered. This list all the GO terms the gene is involved in and also the frequency which they are involved. If a gene had the GO term "Sulfur compound metabolism" it got marked as "yes" in that specific column in the tables above. Only four genes in total were found to have a connection
 
 As can be seen in the tables, only one gene seemed to be significantly involved in sulfur compound metabolism. 
 
