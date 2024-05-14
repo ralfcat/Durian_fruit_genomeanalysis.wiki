@@ -3,7 +3,7 @@ Two differential analysis were run, each identifying the ten most significant ge
 
 
 ![Skärmavbild 2024-05-14 kl  16 57 19](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/84ae2565-8506-42af-9565-c51e76178b00)
--a4fb-7c8f34fc6a59)
+
 
 The table above shows the ten most significant genes in the tissue comparison in the Musang King cultivar.
 
