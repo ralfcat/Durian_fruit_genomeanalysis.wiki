@@ -5,6 +5,7 @@ Before the genome could be annotated, the RNA seq reads was mapped to the masked
 
 ### Command
 The analysis was run with star/2.7.11a
+
 STAR --runThreadN 8 \
      --runMode genomeGenerate \
      --genomeDir $GENOME_DIR \
