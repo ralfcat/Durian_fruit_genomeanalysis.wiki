@@ -62,7 +62,7 @@ Here, only four genes were upregulated and five downregulated with the rest bein
 #### Heatmap of 10 Most Significant Genes
 
 ![bild](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/38251b99-fb7b-4784-abde-f18f9ad90b0e)
-The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples). See Biological Interpretation for further analysis of the significant genes.
+The heatmap shows the ten most significant genes when comparing arils between the Musang King and Monthong culitvar. The rows in the heatmap represent a given gene and the columns represents the specific sample (see *Metadata.csv* for information regarding samples). See *Biological Interpretation* for further analysis of the significant genes.
 ### PCA
 There were eight samples in total, each of them containing around 1300 genes with a significant gene count. This is a large dataset, which can be incrediby difficult to work with. By using PCA as dimensionality reduction, the samples can be compared to each other in gene expression levels. 
 
