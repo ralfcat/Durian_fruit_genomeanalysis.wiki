@@ -3,9 +3,11 @@ Two differential expression analysis were run, each identifying the ten most sig
 
 
 ![Skärmavbild 2024-05-14 kl  18 23 42](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/3c1aa6a3-cc89-4705-b319-f00f63d7cd02)
+
 *The table above shows the ten most significant genes in the tissue comparison in the Musang King cultivar.*
 
 ![Skärmavbild 2024-05-14 kl  18 24 57](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/dfb460b7-edeb-4757-8a75-99e814a6d6b7)
+
 *This table shows the ten most significant genes in the aril comparison between the Musang King and Monthong cultivar.*
 
 The "Genes" column is the unique names given by Braker and eggnogmapper to the gene. It is not something that is searchable and universal for each gene, it is simply included to allow for recognition of the gene in the heatmap. The "E-value" is a measure of significance, how likely it is find a similar match by chance with A low E-value score being prefered. "eggNog OGs" specifies the accession number used for Orthologus Groups (OGs) in the eggNOG database. The "Function" column specifies the function of the gene and was fetched from the eggNOG database by searching the OG-number. "Involved in sulfur processes", is rather self explanitory. It simply states wether the gene is known to participate in processes involving sulfur, mainly having the GO term "Sulfur compound metabolism". The final column, "Involved in ethylene processes", also states wether the gene is known to participate in ethylene related processes
