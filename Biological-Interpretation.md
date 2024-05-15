@@ -1,5 +1,5 @@
 ## Important Genes
-Two differential analysis were run, each identifying the ten most significant genes. By cross-matching these genes with the functional annotations from eggnogmapper, the function and role of the genes can be infered.
+Two differential expression analysis were run, each identifying the ten most significant genes. By cross-matching these genes with the functional annotations from eggnogmapper, the function and role of the genes can be infered.
 
 
 ![Skärmavbild 2024-05-14 kl  18 23 42](https://github.com/ralfcat/Durian_fruit_genomeanalysis/assets/37572934/3c1aa6a3-cc89-4705-b319-f00f63d7cd02)
