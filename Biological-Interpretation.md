@@ -29,7 +29,7 @@ For both heatmaps, there is a clear boundary line between the samples and up-dow
 
 ## Discepancies Between Project and Paper
 
-The results were not the same in comparison with the reference paper. This is because the entire pipeline from denovo assembly to differential expression can vary greatly depending on software, flags used and by pure chance. 
+The results were not the same in comparison with the reference paper. This is because the entire pipeline from denovo assembly to differential expression can vary greatly depending on software, flags used and by pure chance. The paper also analyzed the entire genome of the durian fruit, while this project only focused on chromosome 10. If the genes related to odor are spread throughout the genome of the durian fruit, it is not likely that the same genes will be found by only analyzing a specific chromosome. 
 
 ## Conclusion
 In conclusion, no gene was found to be deterministictly linked to the characteristic odor of the durian fruit. Some candidates were found, with the CBF1 gene being the most likely candidate due to its association with both sulfur and ethylene related pathways. However, more research would have to be done on this specific gene to draw any conclusion which is out of the scope of this project. The main contributor to the odor of the durian fruit was MGL according to the paper, however, this gene was not found to be significantly expressed in any of the samples provided. Though, it is worth noting that the article only postulates a possible relationship between MGL and VSCs and specifically mentions that further investigations has to be done to conclude anything.
