@@ -61,6 +61,7 @@ Eggnogmapper is a tool for functional annotation of a genome. It utilizes the eg
 
 
 ### Command
+
 gffread $genemark -g $ref_genome -y ${output_dir}/predicted_proteins.faa
 
 Here, "genemark" is the genemark.gtf file which was the "main" output from Braker, "g" sets the path to the reference genome which in this case is the masked genome from repeatmasker and "y" is the output directory.
