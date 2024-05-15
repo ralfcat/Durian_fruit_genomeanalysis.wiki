@@ -23,8 +23,7 @@ STAR --runThreadN 8 \
 This command performs the actual mapping of the RNA seq data to the masked genome. "--readFilesIn $read1 $read2" specifies the input files containing the RNA seq reads, where read1 and read2 are placeholders for the forward and reverse reads respectively. "readFileCommand zcat" specifies that the input files are compressed and needs to be decompressed using zcat. "outFileNamePrefix" sets the specific outfile name. Finally, "outSAMtype BAM SortedByCoordinate" specifies the format of the output file to be in BAM format, aswell as it should be sorted by genomic coordinates. Having the output file in BAM format instead of SAM is highly appropriate when dealing with large genomic files, since BAM files are more compressed than SAM files. 
 
 ## Annotation using Braker
-Annotating the genome is crucial for gene prediction and to be able to analyze the function of an organism further
-To annotate the genome, *Braker* was used. Braker is essentially a pipeline which utilizes both Genemark-ET and Augustus to create genome annotations. 
+Annotating the genome is crucial for gene prediction and to be able to analyze the function of an organism further. To annotate the genome, *Braker* was used. Braker is essentially a pipeline which utilizes both Genemark-ET and Augustus to create genome annotations. 
 
 ### Command
 braker.pl \
