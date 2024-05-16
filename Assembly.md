@@ -43,7 +43,7 @@ BWA creates a SAM file as its output which can be very large. To adress this, sa
 ## Assembly polishing Pilon
 After mapping the Illumina WGS reads to the PacBio Flye assembly, the resulting BAI file was put into *Pilon*. Pilon improves the genome assembly by correcting bases, misassemblies and filling gaps using the mapped reads.
 
-## Command
+### Command
 java -Xmx14G -jar $PILON_HOME/pilon.jar \
     --genome $ASSEMBLY_PATH \
     --frags $BAM_DIR \
